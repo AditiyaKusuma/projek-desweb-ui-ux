@@ -11,7 +11,10 @@ export const CAMPUS_META = {
   serviceHours: 'Senin – Jumat, 08.00 – 16.00 WITA',
   areaHa: 300,
   facultiesCount: 3,
-  programsCount: 24
+  programsCount: 25,
+  mapsEmbedQuery: 'Institut Teknologi Kalimantan, Balikpapan',
+  mapsUrl:
+    'https://www.google.com/maps/search/?api=1&query=Institut+Teknologi+Kalimantan+Balikpapan'
 }
 
 export const NAV_LINKS = [
@@ -26,7 +29,7 @@ export const NAV_LINKS = [
 export const CAMPUS_STATS = [
   { label: 'Luas Kawasan Kampus', value: '300 Ha', note: 'Karang Joang Km. 15', icon: 'fa-solid fa-tree' },
   { label: 'Fakultas', value: '3', note: 'FSTI, FRTI, dan FPB', icon: 'fa-solid fa-layer-group' },
-  { label: 'Program Studi S1', value: '24', note: 'Sains, Rekayasa & Desain', icon: 'fa-solid fa-book-open' },
+  { label: 'Program Studi S1', value: '25', note: 'Sains, Rekayasa & Desain', icon: 'fa-solid fa-book-open' },
   { label: 'Zona Fasilitas Utama', value: '7+', note: 'Gedung Kuliah, Lab & Asrama', icon: 'fa-solid fa-building' }
 ]
 
@@ -265,7 +268,7 @@ export const FACULTIES = [
     shortName: 'Sains & Teknologi Informasi',
     icon: 'fa-solid fa-laptop-code',
     description:
-      'Berfokus pada sains dasar, statistika, ilmu data, komputasi, bisnis digital, dan rekayasa elektro untuk transformasi digital Kalimantan.',
+      'Berfokus pada sains dasar, statistika, ilmu data, komputasi, bisnis digital, rekayasa elektro, dan teknologi biomedis untuk transformasi digital serta kesehatan Kalimantan.',
     programs: [
       {
         id: 'matematika',
@@ -330,6 +333,21 @@ export const FACULTIES = [
         summary: 'Sistem tenaga listrik, otomasi kendali, robotika, telekomunikasi, dan mikrokontroler IoT.',
         careers: ['Electrical Power Engineer', 'Automation & PLC Engineer', 'IoT Hardware Engineer', 'Telecom Engineer'],
         iknRelevance: 'Pengembangan smart grid energi terbarukan IKN serta otomasi kilang dan industri Balikpapan.'
+      },
+      {
+        id: 'teknik-biomedis',
+        name: 'Teknik Biomedis',
+        building: 'Gedung E/F/G & Lab Terpadu',
+        summary:
+          'Integrasi rekayasa, elektronika medis, biomekanika, biomaterial, dan pengolahan citra medis untuk inovasi alat kesehatan.',
+        careers: [
+          'Biomedical Engineer',
+          'Clinical Engineer Rumah Sakit',
+          'Medical Device R&D Engineer',
+          'Healthcare Technology Specialist'
+        ],
+        iknRelevance:
+          'Mendukung pengembangan rumah sakit cerdas, teknologi telemedicine, dan kemandirian alat kesehatan di Kalimantan dan IKN.'
       }
     ]
   },
@@ -521,11 +539,11 @@ export const UKM_LIST = [
     name: 'KM ITK & Himpunan Mahasiswa Prodi',
     category: 'Ormawa',
     icon: 'fa-solid fa-people-group',
-    members: '24 Himpunan + Kabinet KM',
+    members: '25 Himpunan + Kabinet KM',
     schedule: 'Rapat Mingguan & Program Semesteran',
     location: 'Sekretariat Ormawa & Gedung B/C/D',
     summary:
-      'Wadah organisasi mahasiswa mulai dari Kabinet KM ITK, Senat Mahasiswa, hingga 24 Himpunan Program Studi untuk advokasi dan pengabdian.',
+      'Wadah organisasi mahasiswa mulai dari Kabinet KM ITK, Senat Mahasiswa, hingga 25 Himpunan Program Studi untuk advokasi dan pengabdian.',
     skills: ['Kepemimpinan', 'Advokasi Mahasiswa', 'Manajemen Organisasi', 'Relasi Alumni']
   },
   {
@@ -695,7 +713,7 @@ export const FAQ_ITEMS = [
     id: 'faq-2',
     question: 'Ada berapa fakultas dan program studi S1 di ITK?',
     answer:
-      'ITK memiliki 3 fakultas (FSTI, FRTI, dan FPB) yang menaungi 24 Program Studi jenjang Sarjana (S1) di bidang sains, teknologi informasi, rekayasa industri, infrastruktur, desain, dan teknologi maritim.'
+      'ITK memiliki 3 fakultas (FSTI, FRTI, dan FPB) yang menaungi 25 Program Studi jenjang Sarjana (S1) di bidang sains, teknologi informasi, rekayasa industri, infrastruktur, desain, dan teknologi maritim.'
   },
   {
     id: 'faq-3',

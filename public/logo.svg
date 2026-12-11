@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="itkBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="55%" stop-color="#00529B" />
+      <stop offset="100%" stop-color="#00356B" />
+    </linearGradient>
+    <linearGradient id="itkGold" x1="48" y1="24" x2="53" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Emblem Base -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#itkBg)" />
+  <rect
+    x="3"
+    y="3"
+    width="58"
+    height="58"
+    rx="13"
+    stroke="#FFFFFF"
+    stroke-opacity="0.18"
+    stroke-width="1.5"
+  />
+
+  <!-- Graduation Cap (Mortarboard) -->
+  <path d="M32 12L54 22.5L32 33L10 22.5L32 12Z" fill="#FFFFFF" />
+
+  <!-- Golden Tassel -->
+  <path
+    d="M50.5 24.2V35.2"
+    stroke="url(#itkGold)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+  <circle cx="50.5" cy="37.5" r="2.7" fill="url(#itkGold)" />
+
+  <!-- Campus Shield / Map-Pin Guide Base -->
+  <path
+    d="M19 29.8L32 36L45 29.8V37.2C45 43.8 39.2 48.8 32 52.5C24.8 48.8 19 43.8 19 37.2V29.8Z"
+    fill="#FFFFFF"
+    fill-opacity="0.96"
+  />
+
+  <!-- Compass Star Inside Guide Pin -->
+  <path
+    d="M32 38L34.1 41.4L37.5 42.8L34.1 44.2L32 47.6L29.9 44.2L26.5 42.8L29.9 41.4L32 38Z"
+    fill="#00529B"
+  />
+</svg>

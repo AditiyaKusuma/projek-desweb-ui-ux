@@ -16,11 +16,13 @@ const filteredFacilities = computed(() => {
 <template>
   <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
     <div class="mb-8">
-      <p class="text-xs font-semibold uppercase tracking-wide text-[#00529B]">
+      <p class="text-xs font-semibold uppercase tracking-wide text-[#00529B] dark:text-sky-400">
         Sarana & Prasarana
       </p>
-      <h1 class="mt-1 text-3xl font-extrabold text-slate-900">Fasilitas & Gedung Kampus</h1>
-      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">
+      <h1 class="mt-1 text-3xl font-extrabold text-slate-900 dark:text-slate-100">
+        Fasilitas & Gedung Kampus
+      </h1>
+      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">
         Kenali lokasi gedung perkuliahan, laboratorium terpadu, masjid, kantin, hingga asrama
         mahasiswa di kawasan 300 Ha ITK Karang Joang. Klik kartu untuk melihat rincian dan tips
         kunjungan.
@@ -36,8 +38,8 @@ const filteredFacilities = computed(() => {
         class="rounded-lg border px-3.5 py-2 text-sm font-medium transition-colors"
         :class="
           selectedCategory === cat.id
-            ? 'border-[#00529B] bg-[#00529B] text-white'
-            : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-100'
+            ? 'border-[#00529B] bg-[#00529B] text-white dark:border-[#0066C0] dark:bg-[#0066C0]'
+            : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800'
         "
         @click="selectedCategory = cat.id"
       >

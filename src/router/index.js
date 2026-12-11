@@ -12,37 +12,37 @@ const routes = [
     path: '/',
     name: 'beranda',
     component: HomeView,
-    meta: { title: 'Beranda — Panduan Kampus ITK' }
+    meta: { title: 'Beranda — Campus Guide ITK' }
   },
   {
     path: '/prodi',
     name: 'prodi',
     component: ProdiView,
-    meta: { title: 'Fakultas & Program Studi — Panduan Kampus ITK' }
+    meta: { title: 'Fakultas & Program Studi — Campus Guide ITK' }
   },
   {
     path: '/fasilitas',
     name: 'fasilitas',
     component: FasilitasView,
-    meta: { title: 'Fasilitas & Gedung — Panduan Kampus ITK' }
+    meta: { title: 'Fasilitas & Gedung — Campus Guide ITK' }
   },
   {
     path: '/ukm',
     name: 'ukm',
     component: UkmView,
-    meta: { title: 'UKM & Organisasi — Panduan Kampus ITK' }
+    meta: { title: 'UKM & Organisasi — Campus Guide ITK' }
   },
   {
     path: '/panduan-maba',
     name: 'panduan-maba',
     component: PanduanMabaView,
-    meta: { title: 'Panduan Maba & Biaya Hidup — Panduan Kampus ITK' }
+    meta: { title: 'Panduan Maba & Biaya Hidup — Campus Guide ITK' }
   },
   {
     path: '/kontak',
     name: 'kontak',
     component: KontakView,
-    meta: { title: 'Kontak & Kunjungan — Panduan Kampus ITK' }
+    meta: { title: 'Kontak & Kunjungan — Campus Guide ITK' }
   },
   {
     path: '/:pathMatch(.*)*',
